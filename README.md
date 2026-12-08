@@ -1,6 +1,4 @@
-# Ayaan Izhar (ayaanizhar)
-
-I'm Ayaan Izhar, an AI backend engineer. I like the part that starts after the demo works.
+AI backend engineer. I like the part that starts after the demo works.
 
 Questions I keep coming back to:
 - What happens when the model is confidently wrong?
