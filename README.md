@@ -1,12 +1,12 @@
 # Ayaan Izhar (ayaanizhar)
 
-I'm Ayaan Izhar, an AI Backend Engineer at MindHive. I build AI systems that run in production.
+I'm Ayaan Izhar, an AI backend engineer. I like the part that starts after the demo works.
 
-**Things I've built**
-- **A voice AI receptionist**
-- **Failover fix at Experian**: cut downtime from about 60 seconds to about 1
-- **Claude Code plugins**: shared skills, commands and hooks for an engineering team
+Questions I keep coming back to:
+- What happens when the model is confidently wrong?
+- Who notices when something fails quietly?
+- Is the smart answer worth what it costs to run?
 
-**I work with** Python, FastAPI, TypeScript, PostgreSQL, Docker, AWS and LLM APIs
+Usually thinking in Python, TypeScript and SQL.
 
-**Find me:** [LinkedIn](https://www.linkedin.com/in/ayaanizhar)
+[LinkedIn](https://www.linkedin.com/in/ayaanizhar)
